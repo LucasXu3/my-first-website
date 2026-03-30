@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">    
+<style>
+    /* 这是给整个网页身体的样式 */
+    body {
+        background-color: #f4f4f9; /* 把背景变成浅灰蓝色 */
+        font-family: "Microsoft YaHei", sans-serif; /* 把默认字体换成微软雅黑，看着更舒服 */
+        padding: 20px; /* 给网页四周留点空隙，不至于贴在屏幕边缘 */
+    }
+
+    /* 这是专门给大标题的样式 */
+    h1 {
+        color: #47d7ff; /* 把大标题变成青蓝色 */
+        text-align: center; /* 让大标题居中显示 */
+    }
+
+    /* 这是给图片的样式 */
+    img {
+        border-radius: 15px; /* 给你的 doge 图片加上圆角，显得更圆润可爱 */
+        box-shadow: 5px 5px 15px rgba(0,0,0,0.2); /* 给图片加一点高级的阴影 */
+    }
+    /* 这是给那个叫 container 的盒子的专属样式 */
+    .container {
+        max-width: 800px; /* 限制盒子的最大宽度，不让它无限拉长 */
+        margin: 0 auto; /* 核心魔法：让这个盒子在网页正中间居中显示！ */
+        background-color: #ffffff; /* 给盒子涂上纯白色的背景 */
+        padding: 40px; /* 让盒子里的文字离盒子边缘远一点，多点呼吸感 */
+        border-radius: 20px; /* 给盒子也加上圆角 */
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1); /* 给整个白盒子加个高级的弥散阴影 */
+    }
+    #magic-btn {
+    background-color: #4CAF50; /* 绿色背景 */
+    color: white; /* 白色文字 */
+    padding: 10px 20px; /* 按钮内部留白 */
+    border: none; /* 去掉默认边框 */
+    border-radius: 5px; /* 一点小圆角 */
+    font-size: 16px;
+    cursor: pointer; /* 鼠标放上去会变成小手图标 */
+    margin-top: 20px;
+}
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个网站</title>
+</head>
+<body>
+    <div class="container"> 
+        
+        <h1>Hello World! 这是我的第一个网页！</h1>
+        <p>我正在跟着师父学习从零开始搭建网页，感觉非常有趣！</p>
+        
+        <h2>我的学习目标</h2>
+        <ul>
+            <li>掌握HTML基础语法</li>
+            <li>学会使用CSS美化网页</li>
+            <li>理解JavaScript的基本概念</li>
+        </ul>
+        
+        <p>我最喜欢的搜索引擎是 <a href="https://www.google.com" target="_blank">Google</a>。</p>
+        <img src="./images/doge.jpg" alt="一张doge表情包" width="400">
+        <button id="magic-btn">点我触发魔法</button>
+    </div> 
+    <script>
+        // 1. 根据身份证号（id）找到我们刚刚创建的按钮，把它存到变量里
+        let myButton = document.getElementById("magic-btn");
+
+        // 2. 给这个按钮绑定一个“点击（onclick）”事件
+        myButton.onclick = function() {
+            // 3. 当点击发生时，执行这里的动作：弹出一个警告框
+            alert("恭喜你！你成功触发了你的第一段 JavaScript 代码！🎉");
+        };
+    </script>
+    </body>
+
+</html>
